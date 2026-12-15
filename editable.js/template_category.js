@@ -96,7 +96,7 @@ function showCategories(data) {
   const noResult = data.filter((item) => getGroup(item.inspection_results) === 'none');
 
   return `
-    <h2 class="view-title">ð Category View</h2>
+    <h2 class="view-title">Category View</h2>
     <p class="view-description">Inspections grouped by result, most serious first</p>
     ${buildGroup('Closed (to be revisited)', closed)}
     ${buildGroup('Non-compliant / violations', nonCompliant)}
