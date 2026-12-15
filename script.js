@@ -1,6 +1,6 @@
 import showCards from './editable_js/template_cards.js';
 import showCategories from './editable_js/template_category.js';
-import { showCharts, drawCharts } from './editable_js/template_charts.js';
+import { showCharts, drawCharts } from './editable.js/template_charts.js';
 import showTable from './editable_js/template_table.js';
 
 import loadData from './editable_js/load_data.js';
