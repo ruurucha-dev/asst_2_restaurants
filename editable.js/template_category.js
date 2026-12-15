@@ -69,7 +69,7 @@ function buildGroup(title, records) {
 
   return `
     <section class="category-section">
-      <h3 class="category-header">${title}: ${records.length} inspections Â· Most recent: ${latest}</h3>
+      <h3 class="category-header">${title}: ${records.length} inspections, Most recent: ${latest}</h3>
       <table class="restaurant-table">
         <caption>${title}: ${records.length} inspections, most recent on ${latest}</caption>
         <thead>
