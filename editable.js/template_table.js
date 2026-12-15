@@ -22,7 +22,7 @@
   
   function showTable(compliantrests) {
   const rowsHTML = compliantrests.filter((compliantlist) => compliantlist.inspection_results === "Compliant - No Health Risk")
-    .map((list) => `
+    .map((inspection) => `
             <tr>
             <td>${orNotListed(inspection.name)}</td>    
             <td>${orNotListed(inspection.category)}</td>
@@ -50,6 +50,7 @@
                 <tbody> 
                    ${rowsHTML} 
                    </tbody>
+                   </table>
             `;
 }
 
